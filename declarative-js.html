@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JS Counter</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        #app { text-align: center; padding: 2em; }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <h1 id="counter">Counter: 0</h1>
+        <button id="increment-btn">Increment</button>
+    </div>
+
+    <script>
+        const counterElement = document.getElementById('counter');
+        const incrementButton = document.getElementById('increment-btn');
+
+        let count = 0;
+
+        function updateCounter() {
+            counterElement.textContent = `Counter: ${count}`;
+        }
+
+        incrementButton.addEventListener('click', () => {
+            count++;
+            updateCounter();
+        });
+    </script>
+</body>
+</html>
